@@ -1,0 +1,39 @@
+# 数据集和模型权重（文件过大，不上传）
+data/
+checkpoints/
+
+# macOS 系统文件
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+Icon
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+.Python
+
+# 虚拟环境
+venv/
+env/
+.conda/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 日志
+*.log
